@@ -67,13 +67,13 @@ export default function PixRecheado() {
         {/* Cabeçalho */}
         <div className="absolute top-[4.5%] left-0 w-full text-center">
           <h1 className="text-[27vw] sm:text-[132px] leading-[0.85] tracking-[-7px] font-black">
-            PIX
+            Rifa
           </h1>
 
           {/* Faixa RECHEADO */}
           <div className="relative mx-auto mt-1 w-[88%] -rotate-[3deg]">
             <div className="absolute inset-0 bg-[#242424] -skew-x-6" />
-            <div className="absolute inset-y-1 left-[-8px] right-[-8px] bg-[#292929]/80 -rotate-1" />
+            <div className="absolute inset-y-1 left-[-8px] right-[-8px] bg-red-700/80 -rotate-1" />
 
             <div className="relative py-2 text-center">
               <span
